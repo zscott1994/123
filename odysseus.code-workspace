@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"uri": "vscode-remote://codespaces+probable-trout-77vw5gq97wv4cw6w7/workspaces/odysseus"
+		}
+	],
+	"remoteAuthority": "codespaces+probable-trout-77vw5gq97wv4cw6w7",
+	"settings": {
+		"powershell.powerShellAdditionalExePaths": [
+			"/usr/bin/pwsh"
+		]
+	}
+}
